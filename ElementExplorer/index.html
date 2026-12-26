@@ -96,6 +96,18 @@
         font-weight: 700;
       }
 
+      .store-badge {
+        display: block;
+        width: fit-content;
+        flex: none;
+      }
+
+      .store-badge img {
+        display: block;
+        width: auto;
+        height: 48px;
+      }
+
       .atom {
         position: relative;
         aspect-ratio: 1;
@@ -177,6 +189,8 @@
 
       footer a { color: var(--cyan); }
 
+      footer .store-badge { margin-bottom: 20px; }
+
       @media (max-width: 820px) {
         main { padding-top: 32px; }
         .hero { grid-template-columns: 1fr; min-height: auto; }
@@ -193,6 +207,9 @@
           <h1>3D Elements</h1>
           <p class="lead">Explore the periodic table through premium 3D atom models, 360-degree molecule views, and visual learning challenges designed for students, teachers, and curious minds.</p>
           <div class="actions">
+            <a class="store-badge" href="https://apps.apple.com/app/id6777505684?pt=127989938&amp;ct=3delementsweb&amp;mt=8" aria-label="Download on the App Store" rel="noopener">
+              <img src="badge-en.svg" alt="" width="144" height="48">
+            </a>
             <a class="button primary" href="support.html">Support</a>
             <a class="button" href="privacy.html">Privacy Policy</a>
           </div>
@@ -222,6 +239,9 @@
       </section>
 
       <footer>
+        <a class="store-badge" href="https://apps.apple.com/app/id6777505684?pt=127989938&amp;ct=3delementsweb&amp;mt=8" aria-label="Download on the App Store" rel="noopener">
+          <img src="badge-en.svg" alt="" width="144" height="48">
+        </a>
         <p>3D Elements does not collect personal data. For questions, visit <a href="support.html">Support</a>.</p>
       </footer>
     </main>
